@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+
+    <script src="./index.js"></script>
+    
+</body>
+</html>
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Mening Birinchi O'yinim</title>
+    <style>
+        /* Bu qism o'yinni chiroyli qiladi (CSS) */
+        body { 
+            text-align: center; 
+            font-family: 'Arial', sans-serif; 
+            transition: 0.5s; /* Rang silliq o'zgarishi uchun */
+            padding-top: 100px;
+        }
+        button {
+            padding: 20px 40px;
+            font-size: 25px;
+            cursor: pointer;
+            border-radius: 50px;
+            border: none;
+            background-color: white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        button:hover { transform: scale(1.1); }
+    </style>
+</head>
+<body>
+
+    <h1 id="yozuv">Rangingni tanla!</h1>
+    <p>Ballar: <span id="ball">0</span></p>
+    
+    <button onclick="sehrliHarakat()">Meni Bos! ✨</button>
+
+    <script>
+        // BU YERDA JAVASCRIPT SEHRI BOSHLANADI
+        let ochko = 0;
+
+        function sehrliHarakat() {
+            // 1. Tasodifiy rang yaratish
+            const ranglar = ["#FF5733", "#33FF57", "#3357FF", "#F333FF", "#FFD700", "#00FFFF"];
+            const tasodifiyRang = ranglar[Math.floor(Math.random() * ranglar.length)];
+
+            // 2. Sayt rangini o'zgartirish
+            document.body.style.backgroundColor = tasodifiyRang;
+
+            // 3. Ballarni hisoblash
+            ochko = ochko + 1;
+            document.getElementById("ball").innerText = ochko;
+
+            // 4. Shartli operator (if/else)
+            if (ochko === 10) {
+                document.getElementById("yozuv").innerText = "Siz JS ustasisiz! 🏆";
+                alert("Tabriklaymiz! 10 ball to'pladingiz!");
+            }
+        }
+    </script>
+
+</body>
+</html> -->
